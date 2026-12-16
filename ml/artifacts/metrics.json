@@ -1,6 +1,6 @@
 {
-  "trained_at": "2026-12-16T04:37:58.582732+00:00",
-  "n_rows": 3288674,
+  "trained_at": "2026-12-16T19:45:57.658995+00:00",
+  "n_rows": 3308723,
   "n_service_days": 62,
   "n_distinct_hours": 24,
   "split": "rolling-origin walk-forward CV (5 folds, pooled)",
@@ -29,21 +29,21 @@
     {
       "test_day": "20261216",
       "train_rows": 3287873,
-      "test_rows": 801
+      "test_rows": 20850
     }
   ],
   "is_smoke_model": false,
   "regression": {
-    "mae_minutes": 2.459,
-    "rmse_minutes": 4.2,
-    "r2": 0.222,
-    "baseline_mae_minutes": 2.875
+    "mae_minutes": 2.235,
+    "rmse_minutes": 3.774,
+    "r2": 0.285,
+    "baseline_mae_minutes": 2.8
   },
   "classification": {
-    "roc_auc": 0.839,
-    "accuracy": 0.884,
-    "precision": 0.594,
-    "recall": 0.266,
+    "roc_auc": 0.846,
+    "accuracy": 0.898,
+    "precision": 0.607,
+    "recall": 0.246,
     "late_rate": 0.152
   }
 }

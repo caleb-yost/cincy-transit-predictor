@@ -1,49 +1,49 @@
 {
-  "trained_at": "2026-12-31T17:34:22.668636+00:00",
-  "n_rows": 2941017,
+  "trained_at": "2027-01-01T17:47:48.441411+00:00",
+  "n_rows": 2946064,
   "n_service_days": 62,
   "n_distinct_hours": 24,
   "split": "rolling-origin walk-forward CV (5 folds, pooled)",
   "n_folds": 5,
   "fold_log": [
     {
-      "test_day": "20261227",
-      "train_rows": 2675316,
-      "test_rows": 56368
-    },
-    {
       "test_day": "20261228",
-      "train_rows": 2731684,
+      "train_rows": 2672293,
       "test_rows": 46970
     },
     {
       "test_day": "20261229",
-      "train_rows": 2778654,
+      "train_rows": 2719263,
       "test_rows": 67171
     },
     {
       "test_day": "20261230",
-      "train_rows": 2845825,
+      "train_rows": 2786434,
       "test_rows": 66457
     },
     {
       "test_day": "20261231",
-      "train_rows": 2912282,
-      "test_rows": 28735
+      "train_rows": 2852891,
+      "test_rows": 74110
+    },
+    {
+      "test_day": "20270101",
+      "train_rows": 2927001,
+      "test_rows": 19063
     }
   ],
   "is_smoke_model": false,
   "regression": {
-    "mae_minutes": 1.801,
-    "rmse_minutes": 2.681,
-    "r2": 0.185,
-    "baseline_mae_minutes": 2.271
+    "mae_minutes": 1.893,
+    "rmse_minutes": 2.94,
+    "r2": 0.191,
+    "baseline_mae_minutes": 2.3
   },
   "classification": {
-    "roc_auc": 0.804,
-    "accuracy": 0.928,
-    "precision": 0.591,
-    "recall": 0.065,
-    "late_rate": 0.126
+    "roc_auc": 0.8,
+    "accuracy": 0.924,
+    "precision": 0.587,
+    "recall": 0.053,
+    "late_rate": 0.123
   }
 }
